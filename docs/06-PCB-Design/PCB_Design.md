@@ -18,3 +18,5 @@ The front of the PCB: ![PCB](PCB_3D_Back.png)
 ## Resources
 
 The PCB report as a PDF download is available [*here*](DFM_Report.pdf).
+
+The PCB is available [*here*](RAS304_PCB.zip).
