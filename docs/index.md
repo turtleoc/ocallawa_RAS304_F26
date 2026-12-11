@@ -17,14 +17,17 @@ for<br>
 
 * This is my portion of work for our RAS 304 project. This being Project OpenField a small autonomous robot that will draw out simple shapes and patterns on the floor.
 
-### Project Summary
+## Project Summary
 
-* This is my personal github storing my work for our [team project](https://ras4-f26-2028-team-1.github.io/RAS304-F26-team1.github.io/)
+Project OpenField is a small autonomous robot designed to draw
+simple shapes and patterns on the floor.
 
+## My Contribution
 
-### My Contribution
+My portion of the project was the development of the main
+control board, human-machine interface, and power supply.
 
-* I created the brains of our robot. Allowing and controlling inter-board, sensor, and actuator connection.
-
-To review the details listed of the material used to construct the subsection, you can review it in the [B.O.M](Bill_of_Materials_copy.png) section of the datasheet.
+The finalized board includes an LCD display, navigation buttons,
+indicator LEDs, and connections for communication between
+the team's microcontrollers.
 
