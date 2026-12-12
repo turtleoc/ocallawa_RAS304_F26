@@ -1,33 +1,28 @@
----
-title: RAS 304 ORC
-tags:
-- tag1
-- tag2
----
-<center>
-<font size= "6">Owen Callaway Datasheet</font><br>
-as part of<br>
-<font size= "8"> RAS304 Project Two</font><br>
-for<br>
-<font size= "5"> Team 101 : Project OpenField</font><br>
+# OpenField | Master controller
 
-</center>
+**Owen Callaway &nbsp; / &nbsp; Team 101 &nbsp; / &nbsp; RAS 304 &nbsp; / &nbsp; Fall 2026**
 
-## Introduction
+OpenField marks construction layouts on concrete foundations. My board gives the operator a way to choose a pattern, see sensor feedback and check the indicators. It also provides the local 5 V supply and connects the four subsystem boards.
 
-* This is my portion of work for our RAS 304 project. This being Project OpenField a small autonomous robot that will draw out simple shapes and patterns on the floor.
+[Explore the block diagram](01-Block-Diagram/Block-Diagram.md){ .md-button .md-button--primary }
+[Download project files](09-Resources.md){ .md-button }
 
-## Project Summary
+## Individual datasheet
 
-Project OpenField is a small autonomous robot designed to draw
-simple shapes and patterns on the floor.
+Assignment | What to look for
+---|---
+[Block Diagram](01-Block-Diagram/Block-Diagram.md) | Board responsibilities and requirements
+[Component Selection](02-Component-Selection/Component-Selection.md) | Design choices and MCC pins
+[Bill of Materials](03-BOM/BOM.md) | Quantities and purchasing record
+[Schematic](04-Schematic/schematic.md) | Circuit drawing and PDF
+[Power Budget](05-Power-Budget/Power-Budget.md) | 5 V load and design margin
+[PCB Design](06-PCB-Design/PCB_Design.md) | Assembly, ECAD views and fabrication
+[Microcontroller Code](07-MicroController-Code/PCB_Design.md) | Menu and integration notes
+[Hardware V2.0](08-Hardware-V2.md) | Changes for a second build
+[Resources](09-Resources.md) | Source archives and reports
 
-## My Contribution
+## Team 101
 
-My portion of the project was the development of the main
-control board, human-machine interface, and power supply.
+The [team report](https://ras4-f26-2028-team-1.github.io/RAS304-F26-team1.github.io/) links all five individual datasheets and documents the integration tests.
 
-The finalized board includes an LCD display, navigation buttons,
-indicator LEDs, and connections for communication between
-the team's microcontrollers.
-
+![Master board with the PIC module and four ribbon connectors](07-MicroController-Code/PCB_IRL.png)

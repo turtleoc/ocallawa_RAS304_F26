@@ -1,12 +1,17 @@
----
-title: Microcontroller Code
----
+# Microcontroller Code
 
---- 
-The full code is available [*here*](https://turtleoc.github.io/ocallawa_RAS304_F26/07-MicroController-Code/RAS304_PCB.zip).
----
+[Download the MPLAB X project](RAS304_PCB.zip){ .md-button }
 
----
-The finished PCB : ![PCB](PCB_IRL.png)
----
+## Menu operation
 
+Use Up and Down to highlight an entry. Select opens the pattern list, print screen or status screen. Back clears the print request. The status screen lets the operator test each LED and then all four at once.
+
+## Team code
+
+The ZIP contains the menu and LED test. The [team appendix](https://ras4-f26-2028-team-1.github.io/RAS304-F26-team1.github.io/appendix/) includes the later sensor and motor code.
+
+The robot needs a print request and a clear path before it can drive. If the master goes one second without a LiDAR update, it treats the connection as lost.
+
+[View the PIC pin list](../02-Component-Selection/Component-Selection.md)
+
+![Populated master board](PCB_IRL.png)

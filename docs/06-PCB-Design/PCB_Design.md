@@ -1,22 +1,22 @@
----
-title: PCB Design
----
+# PCB Design
 
-## Overview
+## Assembled board
 
-This PCB is designed to support our teams robot as a central control unit and human machine interface.
+![Populated front with barrel jack, fuse, Nano, LEDs and four ribbon ports](../07-MicroController-Code/PCB_IRL.png)
 
+The power input is at the upper left. The red Nano sits beside the display and input headers. Four indicators occupy the lower left above the subsystem connectors. Only the populated front is documented by a photograph. Bare-board views and a populated rear photograph are unavailable.
 
+## ECAD front
 
------
-The front of the PCB : ![PCB](PCB_3D_Front.png)
------
-The front of the PCB: ![PCB](PCB_3D_Back.png)
------
+![Component side rendered from the routed KiCad board](PCB_3D_Front.png)
 
+## ECAD back
 
-## Resources
+![Solder side rendered from the same KiCad board](PCB_3D_Back.png)
 
-The PCB report as a PDF download is available [*here*](DFM_Report.pdf).
+## Fabrication files
 
-The PCB is available [*here*](RAS304_PCB1.zip).
+- [Original submission Gerbers and drill files](RAS304_PCB1.zip)
+- [Design for manufacturing report](DFM_Report.pdf)
+
+The Gerber archive contains manufacturing layers and drill files.

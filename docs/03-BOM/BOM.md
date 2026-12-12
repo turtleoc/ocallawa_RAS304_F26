@@ -1,38 +1,29 @@
----
-title: Bill of Materials
-tags:
-- tag1
-- tag2
----
+# Bill of Materials
 
-## Overview
-This will include everything that will be purchased for my portion of our RAS 304 Project.
+[Original purchasing worksheet](../05-Power-Budget/RAS304.xlsx)
 
-## Bill of Materials Example (as Table)
+## Master board parts
 
- ![Bill Of Materials](BOM_Updated.png)
+The worksheet records early purchases. This table accounts for the controller, four subsystem connectors and four menu functions. The encoder footprint remains on the drawing. The menu uses buttons instead.
 
-## Component Bill of Materials
+Part | Quantity | Reference or purpose
+---|---:|---
+PIC18F57Q43 Curiosity Nano | 1 | ORC NANO1
+DFR0154 LCD | 1 | ORC1
+LM7805 regulator | 1 | U1
+Switched barrel jack | 1 | J1
+750 mA fuse and holder | 1 | F1
+0.33 uF capacitors | 2 | C1, C2
+0.1 uF capacitor | 1 | C3
+1 kOhm resistor | 1 | R0
+10 kOhm resistors | 3 | R1 to R3, original input network
+330 ohm resistors | 4 | R4 to R7
+Indicator LEDs | 4 | D1 to D4
+Button inputs | 4 | Up, Down, Select, Back
+8-pin ribbon headers | 4 | Motor, LiDAR, cliff and spray
 
+The original $70.04 estimate included an encoder and an external battery assembly. A final purchase total requires the actual order quantities and kit inventory.
 
-| Component | Ref. Des. | Board Qty | Order Qty | Purchase | Supplier | Manufacturer # | Unit Cost | Total |
-|---|---|---:|---:|---|---|---|---:|---:|
-| DFR0154 LCD Display, 20x4 I2C | LCD1 | 1 | 1 | ASU Purchase | DigiKey | DFRobot DFR0154 | $14.00 | $14.00 |
-| Rotary Encoder | ENC1 | 1 | 1 | ASU Purchase | DigiKey | PEC11-4215F-S24 | $4.50 | $4.50 |
-| Tactile Push Buttons (pack) | SW1, SW2 | 2 | 1 | ASU Purchase | Amazon | Generic 10mm tactile pack | $5.99 | $5.99 |
-| LEDs, 5mm (pack) | D1-D4 | 4 | 0 | Not Needed | Course Kit | Generic 5mm LED pack | $5.99 | $5.99 |
-| 330 ohm Resistors | R4-R7 | 4 | 0 | Not Needed | Course Kit | Generic 330R | $0.00 | $0.00 |
-| 1k ohm Resistor | R0 | 1 | 0 | Not Needed | Course Kit | Generic 1K | $0.00 | $0.00 |
-| 10k ohm Resistors | R1-R3 | 3 | 0 | Not Needed | Course Kit | Generic 10K | $0.00 | $0.00 |
-| LM7805 5V Regulator | U1 | 1 | 0 | Not Needed | Course Kit | L7805CV | $0.00 | $0.00 |
-| 0.33uF Capacitors | C1, C2 | 2 | 0 | Not Needed | Course Kit | Generic 334 | $0.00 | $0.00 |
-| Barrel Jack with Switch | J1 | 1 | 0 | Not Needed | Course Kit | Generic switched jack | $0.00 | $0.00 |
-| Fuse (750mA) | F1 | 1 | 1 | Self Purchase | Amazon | Generic fuse | $7.99 | $7.99 |
-| 8-wire pin UART header | X_UART | 1 | 0 | Not Needed | Course Kit | 2x4 IDC Header | $0.00 | $0.00 |
-| **External Powering of Board** | | | | | | | | |
-| 18650 Li-ion | | 2 | 1 | Self Purchase | Amazon | Generic Cell | $14.99 | $14.99 |
-| 2S Cell Holder | | 1 | 1 | Self Purchase | Amazon | Generic 2S | $6.99 | $6.99 |
-| BMS | | 1 | 1 | Self Purchase | Amazon | Generic BMS | $9.59 | $9.59 |
-| **Estimated Total** | | | | | | | | **$70.04** |
+## Original purchasing record
 
-## Estimated Total Cost of Materials: $70.04
+![Earlier BOM including the encoder option](BOM_Updated.png)

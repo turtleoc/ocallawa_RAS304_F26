@@ -1,24 +1,24 @@
----
-title: Power Budget
----
+# Power Budget
 
-## Overview
-> I created the brains of our project. This means my total power consumption is actually very low as I only power the HMI from my board.
+[Original budget and BOM](RAS304.xlsx) - [Course template](PowerBudgetExample.xlsx){ .md-button }
 
-## Power Budget
+The original worksheet reflects the earlier encoder design. The revised estimate below uses the template margin.
 
-| Component                       | Qty | Voltage | Current Each | Total Current |
-| ------------------------------- | --: | ------- | ------------ | ------------- |
-| DFR0154 20x4 LCD Display        | 1   | 5V      | 30 mA        | 30 mA         |
-| PEC11-4215F-S24 Rotary Encoder  | 1   | 5V      | 1 mA         | 1 mA          |
-| Tactile Push Buttons            | 2   | 5V      | 0.5 mA       | 1 mA          |
-| Resistors                       | 3   | 5V      | 1 mA         | 3 mA          |
-| LEDs                            | 4   | 5V      | 10 mA        | 40 mA         |
-|                                 |     |         | **TOTAL**    | **75 mA**     |
+## Estimated power use
 
+I added up the current each part uses with the screen on and all four LEDs lit. The controller current is an estimate.
 
-## Resouces
+Load | Quantity | Current each | Total
+---|---:|---:|---:
+LCD with backlight | 1 | 30 mA | 30 mA
+Indicators | 4 | 10 mA | 40 mA
+PIC board | 1 | 50 mA | 50 mA
+Buttons | 4 | 0.5 mA | 2 mA
+R0, if installed | 1 | 5 mA | 5 mA
+**Estimated subtotal** | | | **127 mA**
 
-![Power Budget](updated_powerbudget.png)
+## What I learned
 
-The power budget and bill of materials are within this Microsoft Excel Sheet [*here*](RAS304.xlsx).
+The board needs about **127 mA at 5 V** under these assumptions. Adding the template's 25% margin gives a target of **159 mA**, or about **0.8 W**.
+
+The display and LEDs account for 70 mA, more than half the estimate. Dimming them when the robot is idle could save power. To check the four-hour battery goal, I would measure the whole robot with the motors and sprayer running.

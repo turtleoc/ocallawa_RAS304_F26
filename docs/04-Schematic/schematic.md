@@ -1,16 +1,9 @@
----
-title: Schematic
----
+# Schematic
 
-## Overview
+The power supply is on the left, the PIC is in the middle, and the display and controls are on the right.
 
-This schematic is designed to support our teams robot as a central control unit and human machine interface.
+![Master schematic with regulator, Nano, display and team interfaces](Updated_Schematic_SS.png)
 
+[High-resolution schematic PDF](Updated%20Schematic.pdf){ .md-button }
 
-![schematic](Updated_Schematic_SS.png)
-
-
-
-## Resources
-
-The schematic as a PDF download is available [*here*](Updated_Schematic.pdf).
+The drawing shows the original dial and wiring. See the [pin list](../02-Component-Selection/Component-Selection.md) for the four buttons and updated team connections.

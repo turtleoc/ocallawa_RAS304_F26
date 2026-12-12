@@ -1,6 +1,17 @@
-site_name: RAS 304 Data Sheet Template
-site_url: https://ras-embedded-systems.github.io/RAS304DataSheetTemplate/
-repo_url: https://github.com/ras-embedded-systems/RAS304DataSheetTemplate
+site_name: OpenField | Owen Callaway
+site_url: https://turtleoc.github.io/ocallawa_RAS304_F26/
+repo_url: https://github.com/turtleoc/ocallawa_RAS304_F26
+nav:
+  - Home: index.md
+  - Block Diagram: 01-Block-Diagram/Block-Diagram.md
+  - Component Selection: 02-Component-Selection/Component-Selection.md
+  - Bill of Materials: 03-BOM/BOM.md
+  - Schematic: 04-Schematic/schematic.md
+  - Power Budget: 05-Power-Budget/Power-Budget.md
+  - PCB Design: 06-PCB-Design/PCB_Design.md
+  - Microcontroller Code: 07-MicroController-Code/PCB_Design.md
+  - Hardware V2.0: 08-Hardware-V2.md
+  - Resources: 09-Resources.md
 edit_uri: edit/main/docs/
 theme:
   name: material
@@ -58,14 +69,9 @@ extra_javascript:
     
 not_in_nav: |
   static
+  Appendix/
   
-copyright: "Copyright &copy; 2025 team-name-here"
 
+copyright: Owen Callaway | RAS 304 | Fall 2026
 extra:
   generator: false
-  social:
-    - icon: fontawesome/regular/file-code
-      link: /2025_fall
-      name: 2023 Site    
-
-# testing
