@@ -4,6 +4,8 @@ I designed the master board, operator interface and local supply. The four ports
 
 ![OpenField master board block diagram](Draw_io.png)
 
+[Block diagram source and image (ZIP)](Block-Diagram.zip)
+
 ## How each part helps
 
 Part | Purpose

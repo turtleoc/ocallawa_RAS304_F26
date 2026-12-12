@@ -16,6 +16,7 @@ The power input is at the upper left. The red Nano sits beside the display and i
 
 ## Fabrication files
 
+- [KiCad project (ZIP)](OpenField-KiCad.zip)
 - [Original submission Gerbers and drill files](RAS304_PCB1.zip)
 - [Design for manufacturing report](DFM_Report.pdf)
 

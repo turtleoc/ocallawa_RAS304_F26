@@ -1,21 +1,30 @@
----
-Section Two : Component Selection
----
+# Component Selection
 
->For my design, the selected components are the **DFR0154 LCD Display** and the **PEC11-4215F-S24 Rotary Encoder**.
+## Final design
 
->The DFR0154 LCD display was selected because of its simple pinout and ease of use. Its serial communication interface reduces the number of connections required between the display and the PIC18F57Q43 microcontroller.
+I kept the DFR0154 display and switched from a dial to four buttons. Up, Down, Select and Back cover everything I need for the menu.
 
->The PEC11-4215F-S24 rotary encoder was selected because of its unlimited rotation and larger physical size compared to the other rotary encoder options. Its continuous rotation makes it well suited for navigating menus and adjusting settings through the human-machine interface.
+Part | Quantity | Why I chose it
+---|---:|---
+PIC18F57Q43 Curiosity Nano | 1 | Matches the other team boards and has enough pins for the controls.
+DFR0154 LCD | 1 | Shows the pattern and status together using two signal wires.
+LM7805 | 1 | Provides 5 V and came with the kit.
 
->Additionally, our design will incorporate two pushbuttons for operating the human-machine interface.
+## MCC configuration
 
+Connection | PIC pins
+---|---
+Up / Down | RA0 / RA1
+Select / Back | RB2 / RF6
+LEDs 1 to 4 | RA4, RD0, RC7, RE2
+LCD clock / data | RC2 / RC3
+Pull-up power | RF5
+LiDAR | RD1 / RD2
+Motor signal | RD3
 
-## Display Module
+The PIC runs at 64 MHz. MCC sets the buttons as inputs with pull-ups, the LEDs as outputs and initializes PWM1. The LCD uses software I2C at address `0x20`.
 
-The display module will provide a visual interface for the user, allowing information and settings to be displayed.
-
-
+The [team code](../07-MicroController-Code/PCB_Design.md) adds UART2 at 9600 baud, a 1 ms Timer0 tick and receive and timer interrupts.
 
 ## Display Module
 
@@ -55,9 +64,9 @@ The display module will provide a visual interface for the user, allowing inform
 
 > **DFR0154 LCD Display:** Its simplistic pinout allows the design to become significantly less complex.
 
-## Dial Interface
+## Original dial options
 
-This will allow the user to interact with the LCD display.
+I originally considered a dial for scrolling through the menu.
 
 1. **WH148 B10K Potentiometer**
 
@@ -91,7 +100,3 @@ This will allow the user to interact with the LCD display.
    | Simple analog interface | Limited rotation |
    | Easy to connect | Small size (9mm) |
    | [Link to product](https://www.digikey.com/en/products/detail/bourns-inc/PTV09A-4215F-B103/3820584) | |
-
-**Choice:**
-
-> **PEC11-4215F-S24 Rotary Encoder:** Its more user-friendly design and higher user quality are unmatched.

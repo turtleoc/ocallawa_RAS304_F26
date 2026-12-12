@@ -1,4 +1,4 @@
-# OpenField | Master controller
+# Project OpenField | Master Board
 
 **Owen Callaway &nbsp; / &nbsp; Team 101 &nbsp; / &nbsp; RAS 304 &nbsp; / &nbsp; Fall 2026**
 
@@ -17,6 +17,8 @@ Assignment | What to look for
 [Power Budget](05-Power-Budget/Power-Budget.md) | 5 V load and design margin
 [PCB Design](06-PCB-Design/PCB_Design.md) | Assembly, ECAD views and fabrication
 [Microcontroller Code](07-MicroController-Code/PCB_Design.md) | Menu and integration notes
+[Hardware V2.0](08-Hardware-V2.md) | Changes for the next board
+[Resources](09-Resources.md) | Project downloads
 
 ## Team 101
 

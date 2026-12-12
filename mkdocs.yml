@@ -1,4 +1,4 @@
-site_name: OpenField | Owen Callaway
+site_name: Project OpenField | Owen Callaway
 site_url: https://turtleoc.github.io/ocallawa_RAS304_F26/
 repo_url: https://github.com/turtleoc/ocallawa_RAS304_F26
 nav:
@@ -10,6 +10,8 @@ nav:
   - Power Budget: 05-Power-Budget/Power-Budget.md
   - PCB Design: 06-PCB-Design/PCB_Design.md
   - Microcontroller Code: 07-MicroController-Code/PCB_Design.md
+  - Hardware V2.0: 08-Hardware-V2.md
+  - Resources: 09-Resources.md
 edit_uri: edit/main/docs/
 theme:
   name: material

@@ -1,5 +1,7 @@
 # Power Budget
 
+[Download the power budget](Master-power.xlsx)
+
 ## Estimated power use
 
 I added up the current each part uses with the screen on and all four LEDs lit. The controller current is an estimate.
@@ -17,4 +19,4 @@ R0, if installed | 1 | 5 mA | 5 mA
 
 The board needs about **127 mA at 5 V** under these assumptions. Adding a 25% margin gives a target of **159 mA**, or about **0.8 W**.
 
-The display and LEDs account for 70 mA, more than half the estimate. Dimming them when the robot is idle could save power. 
+The display and LEDs account for 70 mA, more than half the estimate. Dimming them when the robot is idle could save power.
