@@ -10,10 +10,6 @@ For a second version, I would keep the same PIC and display. My main changes wou
 
 The right side of the schematic still shows the dial I originally planned to use. The final menu uses Up, Down, Select and Back. I would change the drawing and label all four buttons on the board. That would make it easier to connect the panel without having to look up each pin.
 
-## Label the connections
-
-Some connections changed when we put the robot together. For example, the drawing shows Landon's board on RC4 and RC5, but the team code uses RD1 and RD2. I would update the drawing and label each connector by its job. That way, someone replacing the LiDAR board could find the right port without knowing who built it.
-
 ## Make testing easier
 
 I would add places to check the voltage near the regulator and the screen. If the screen flickered, I could check both spots to see whether the problem started at the power supply or closer to the display.
