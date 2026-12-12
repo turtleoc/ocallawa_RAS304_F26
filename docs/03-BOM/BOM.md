@@ -4,7 +4,7 @@
 
 [Download the bill of materials](Master-BOM.xlsx)
 
-This table accounts for the controller, four subsystem connectors and four menu functions. The encoder footprint remains on the drawing. The menu uses buttons instead.
+This table accounts for the controller, four subsystem connectors and four menu functions.
 
 Part | Quantity | Reference or purpose
 ---|---:|---

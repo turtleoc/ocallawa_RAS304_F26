@@ -1,14 +1,18 @@
+---
+glightbox: false
+---
+
 # Hardware V2.0
 
 For a second version, I would keep the same PIC and display. My main changes would make the board easier to connect, test and repair.
 
-![Master board schematic](04-Schematic/OpenField.png)
+![Master board schematic](04-Schematic/finalized_schematic.png)
 
-[View the full schematic](04-Schematic/OpenField.pdf)
+[View the full schematic](04-Schematic/finalized_schematic.pdf)
 
 ## Match the controls to the menu
 
-The right side of the schematic still shows the dial I originally planned to use. The final menu uses Up, Down, Select and Back. I would change the drawing and label all four buttons on the board. That would make it easier to connect the panel without having to look up each pin.
+The revised schematic shows four buttons on the right. I would label them Up, Down, Select and Back on the board so I could connect the panel without looking up each pin.
 
 ## Make testing easier
 
