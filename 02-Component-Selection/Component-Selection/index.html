@@ -92,7 +92,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#component-selection" class="md-skip">
+        <a href="#display-module" class="md-skip">
           Skip to content
         </a>
       
@@ -509,8 +509,6 @@
       <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
       
       
-        
-      
       
         <label class="md-nav__link md-nav__link--active" for="__toc">
           
@@ -553,8 +551,6 @@
   
   
   
-    
-  
   
     <label class="md-nav__title" for="__toc">
       <span class="md-nav__icon md-icon"></span>
@@ -563,10 +559,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#major-components" class="md-nav__link">
+  <a href="#display-module" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Major components
+        Display Module
       
     </span>
   </a>
@@ -574,10 +570,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#pic-pin-assignments" class="md-nav__link">
+  <a href="#display-module_1" class="md-nav__link">
     <span class="md-ellipsis">
       
-        PIC pin assignments
+        Display Module
       
     </span>
   </a>
@@ -585,32 +581,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#mcc-and-project-settings" class="md-nav__link">
+  <a href="#dial-interface" class="md-nav__link">
     <span class="md-ellipsis">
       
-        MCC and project settings
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#display-options" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Display options
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#from-dial-to-buttons" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        From dial to buttons
+        Dial Interface
       
     </span>
   </a>
@@ -831,8 +805,6 @@
   
   
   
-    
-  
   
     <label class="md-nav__title" for="__toc">
       <span class="md-nav__icon md-icon"></span>
@@ -841,10 +813,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#major-components" class="md-nav__link">
+  <a href="#display-module" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Major components
+        Display Module
       
     </span>
   </a>
@@ -852,10 +824,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#pic-pin-assignments" class="md-nav__link">
+  <a href="#display-module_1" class="md-nav__link">
     <span class="md-ellipsis">
       
-        PIC pin assignments
+        Display Module
       
     </span>
   </a>
@@ -863,32 +835,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#mcc-and-project-settings" class="md-nav__link">
+  <a href="#dial-interface" class="md-nav__link">
     <span class="md-ellipsis">
       
-        MCC and project settings
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#display-options" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Display options
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#from-dial-to-buttons" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        From dial to buttons
+        Dial Interface
       
     </span>
   </a>
@@ -928,153 +878,208 @@
   
 
 
-<h1 id="component-selection">Component Selection</h1>
-<h2 id="major-components">Major components</h2>
+  <h1>Component Selection</h1>
+
+<blockquote>
+<p>For my design, the selected components are the <strong>DFR0154 LCD Display</strong> and the <strong>PEC11-4215F-S24 Rotary Encoder</strong>.</p>
+<p>The DFR0154 LCD display was selected because of its simple pinout and ease of use. Its serial communication interface reduces the number of connections required between the display and the PIC18F57Q43 microcontroller.</p>
+<p>The PEC11-4215F-S24 rotary encoder was selected because of its unlimited rotation and larger physical size compared to the other rotary encoder options. Its continuous rotation makes it well suited for navigating menus and adjusting settings through the human-machine interface.</p>
+<p>Additionally, our design will incorporate two pushbuttons for operating the human-machine interface.</p>
+</blockquote>
+<h2 id="display-module">Display Module</h2>
+<p>The display module will provide a visual interface for the user, allowing information and settings to be displayed.</p>
+<h2 id="display-module_1">Display Module</h2>
+<ol>
+<li><strong>DFR0154 Display</strong></li>
+</ol>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../LCD_1.webp" data-desc-position="bottom"><img alt="DFR0154_Display" src="../LCD_1.webp" style="width:350px; height:300px;"></a></p>
 <table>
 <thead>
 <tr>
-<th>Part</th>
-<th>Why I chose it</th>
+<th style="text-align: center;">Pros</th>
+<th style="text-align: center;">Cons</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>PIC18F57Q43 Curiosity Nano</td>
-<td>It has enough pins for the controls and matches the other team boards.</td>
+<td style="text-align: center;">Low cost US$14.00</td>
+<td style="text-align: center;">Bulky</td>
 </tr>
 <tr>
-<td>DFRobot DFR0154 LCD</td>
-<td>Four rows give me room to show the pattern and robot status together.</td>
+<td style="text-align: center;">Simple pinout</td>
+<td style="text-align: center;">Low backlight contrast</td>
 </tr>
 <tr>
-<td>LM7805 regulator</td>
-<td>It supplies 5 V and came with our kit.</td>
+<td style="text-align: center;"><a href="https://www.digikey.com/en/products/detail/dfrobot/DFR0154/7597130">Link to product</a></td>
+<td style="text-align: center;"></td>
 </tr>
 </tbody>
 </table>
-<h2 id="pic-pin-assignments">PIC pin assignments</h2>
+<ol>
+<li><strong>ERM2004DNS-1 Display</strong></li>
+</ol>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../LCD_2.webp" data-desc-position="bottom"><img alt="ERM2004DNS-1 Display" src="../LCD_2.webp" style="width:350px; height:300px;"></a></p>
 <table>
 <thead>
 <tr>
-<th>Connection</th>
-<th>PIC pin</th>
+<th style="text-align: center;">Pros</th>
+<th style="text-align: center;">Cons</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Up</td>
-<td>RA0</td>
+<td style="text-align: center;">Low cost US$7.79</td>
+<td style="text-align: center;">Complex pinout without additional module</td>
 </tr>
 <tr>
-<td>Down</td>
-<td>RA1</td>
+<td style="text-align: center;">High contrast</td>
+<td style="text-align: center;">Difficult mounting</td>
 </tr>
 <tr>
-<td>Select</td>
-<td>RB2</td>
-</tr>
-<tr>
-<td>Back</td>
-<td>RF6</td>
-</tr>
-<tr>
-<td>LED 1</td>
-<td>RA4</td>
-</tr>
-<tr>
-<td>LED 2</td>
-<td>RD0</td>
-</tr>
-<tr>
-<td>LED 3</td>
-<td>RC7</td>
-</tr>
-<tr>
-<td>LED 4</td>
-<td>RE2</td>
-</tr>
-<tr>
-<td>LCD clock (SCL)</td>
-<td>RC2</td>
-</tr>
-<tr>
-<td>LCD data (SDA)</td>
-<td>RC3</td>
-</tr>
-<tr>
-<td>Pull-up power</td>
-<td>RF5</td>
-</tr>
-<tr>
-<td>LiDAR</td>
-<td>RD1 and RD2</td>
-</tr>
-<tr>
-<td>Motor signal</td>
-<td>RD3</td>
+<td style="text-align: center;"><a href="https://www.buydisplay.com/arduino-black-lcd-20x4-i2c-code-character-module-display-high-contrast">Link to product</a></td>
+<td style="text-align: center;"></td>
 </tr>
 </tbody>
 </table>
-<p><strong>LCD address</strong> is <code>0x20</code>. The LiDAR and motor pins follow the <a href="https://ras4-f26-2028-team-1.github.io/RAS304-F26-team1.github.io/appendix/">team code</a>. The <a href="../../04-Schematic/schematic/">schematic</a> shows an earlier layout.</p>
-<h2 id="mcc-and-project-settings">MCC and project settings</h2>
+<ol>
+<li><strong>Hosyond 2.42 SSD1309 Display</strong></li>
+</ol>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../Hoysond.jpg" data-desc-position="bottom"><img alt="Hosyond 2.42 SSD1309 Display" src="../Hoysond.jpg" style="width:350px; height:300px;"></a></p>
 <table>
 <thead>
 <tr>
-<th>Setting</th>
-<th>Value</th>
+<th style="text-align: center;">Pros</th>
+<th style="text-align: center;">Cons</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Clock</td>
-<td>64 MHz</td>
+<td style="text-align: center;">Low cost US$15.99</td>
+<td style="text-align: center;">Complex setup</td>
 </tr>
 <tr>
-<td>Buttons</td>
-<td>Inputs with pull-ups</td>
+<td style="text-align: center;">High pixel count</td>
+<td style="text-align: center;">Fragile</td>
 </tr>
 <tr>
-<td>LEDs</td>
-<td>Outputs</td>
+<td style="text-align: center;">Simple pinout</td>
+<td style="text-align: center;"></td>
 </tr>
 <tr>
-<td>LCD</td>
-<td>Software I2C</td>
-</tr>
-<tr>
-<td>LiDAR</td>
-<td>UART2, 9600 baud, 8N1</td>
-</tr>
-<tr>
-<td>Timer0</td>
-<td>1 ms</td>
-</tr>
-<tr>
-<td>Interrupts</td>
-<td>Timer0 and UART2 receive</td>
-</tr>
-<tr>
-<td>PWM1</td>
-<td>16-bit</td>
+<td style="text-align: center;"><a href="https://www.amazon.com/Hosyond-inches-Display-SSD1309-Arduino/dp/B0G2RFLG1L/ref=sr_1_6?crid=2HMQACBZAN3Q7&amp;dib=eyJ2IjoiMSJ9.Ow-e3_XoNgJW80RouUdQqt4rlTLRowULCs2eUHuLKh96rkOY7GfjGB9KO0b7LyYqkyDlR1Ymn0NjqUqPQ70i80z5Sw-e0HjGJRmJqaxuNWIXu2UgdwsEo4fIA0577m17iI01nDo7AWc9VjutFklhJ8ao0h4QHvXN__vHZTHHWMenyxvrRRYt3nBW_Jx11xhLwyEYtGaQqTf0qUNSZ8qS3zPj4jELu1l4KGe8Vm8Ufag.oeDuK4QLR1GEmp0xCKYhCaBLAN5Yi-H5MR_y_ucGP58&amp;dib_tag=se&amp;keywords=hoysond+2.4+oled&amp;qid=1792512474&amp;sprefix=hoysond+2.4+ole%2Caps%2C177&amp;sr=8-6">Link to product</a></td>
+<td style="text-align: center;"></td>
 </tr>
 </tbody>
 </table>
-<h2 id="display-options">Display options</h2>
-<p>I chose the $14 DFR0154 because it was easy to connect. The cheaper display was harder to mount, and the OLED offered more detail than the menu needed.</p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../LCD_1.webp" data-desc-position="bottom"><img alt="DFR0154 display" src="../LCD_1.webp" width="310"></a></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../LCD_2.webp" data-desc-position="bottom"><img alt="ERM2004DNS-1 alternative" src="../LCD_2.webp" width="220"></a>
-<a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../Hoysond.jpg" data-desc-position="bottom"><img alt="Hosyond OLED alternative" src="../Hoysond.jpg" width="220"></a></p>
-<h2 id="from-dial-to-buttons">From dial to buttons</h2>
-<p>I considered two dials and a rotary encoder. With only a few menu options, four buttons made it easy to scroll, select a pattern and go back.</p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../Pot_1.jpg" data-desc-position="bottom"><img alt="WH148 potentiometer" src="../Pot_1.jpg" width="155"></a>
-<a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../Rotary%201.jpg" data-desc-position="bottom"><img alt="PEC11 encoder" src="../Rotary%201.jpg" width="155"></a>
-<a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../Pot_Small.jpg" data-desc-position="bottom"><img alt="PTV09A potentiometer" src="../Pot_Small.jpg" width="155"></a></p>
+<p><strong>Choice:</strong></p>
+<blockquote>
+<p><strong>DFR0154 LCD Display:</strong> Its simplistic pinout allows the design to become significantly less complex.</p>
+</blockquote>
+<h2 id="dial-interface">Dial Interface</h2>
+<p>This will allow the user to interact with the LCD display.</p>
+<ol>
+<li><strong>WH148 B10K Potentiometer</strong></li>
+</ol>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../Pot_1.jpg" data-desc-position="bottom"><img alt="WH148 B10K Potentiometer" src="../Pot_1.jpg" style="width:350px; height:300px;"></a></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Pros</th>
+<th style="text-align: center;">Cons</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">Low cost US$6.99</td>
+<td style="text-align: center;">Impact sensitive</td>
+</tr>
+<tr>
+<td style="text-align: center;">Simple pinout</td>
+<td style="text-align: center;">Limited rotation</td>
+</tr>
+<tr>
+<td style="text-align: center;">Easy to setup</td>
+<td style="text-align: center;"></td>
+</tr>
+<tr>
+<td style="text-align: center;"><a href="https://www.amazon.com/dp/B07WWLC33K?lv=shuf&amp;channelId=500&amp;plpRedirect=mhFallback">Link to product</a></td>
+<td style="text-align: center;"></td>
+</tr>
+</tbody>
+</table>
+<ol>
+<li><strong>PEC11-4215F-S24 Rotary Encoder</strong></li>
+</ol>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../Rotary%201.jpg" data-desc-position="bottom"><img alt="PEC11-4215F-S24 Rotary Encoder" src="../Rotary%201.jpg" style="width:350px; height:300px;"></a></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Pros</th>
+<th style="text-align: center;">Cons</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">Low cost US$4.50</td>
+<td style="text-align: center;">Impact sensitive</td>
+</tr>
+<tr>
+<td style="text-align: center;">Unlimited rotation</td>
+<td style="text-align: center;">Complex pinout</td>
+</tr>
+<tr>
+<td style="text-align: center;">Larger physical size</td>
+<td style="text-align: center;">Complex setup</td>
+</tr>
+<tr>
+<td style="text-align: center;"><a href="https://www.adafruit.com/product/377">Link to product</a></td>
+<td style="text-align: center;"></td>
+</tr>
+</tbody>
+</table>
+<ol>
+<li><strong>PTV09A-4215F-B103 Potentiometer</strong></li>
+</ol>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../Pot_Small.jpg" data-desc-position="bottom"><img alt="PTV09A-4215F-B103 Potentiometer" src="../Pot_Small.jpg" style="width:350px; height:300px;"></a></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Pros</th>
+<th style="text-align: center;">Cons</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">Very low cost US$0.89</td>
+<td style="text-align: center;">Impact sensitive</td>
+</tr>
+<tr>
+<td style="text-align: center;">Simple analog interface</td>
+<td style="text-align: center;">Limited rotation</td>
+</tr>
+<tr>
+<td style="text-align: center;">Easy to connect</td>
+<td style="text-align: center;">Small size (9mm)</td>
+</tr>
+<tr>
+<td style="text-align: center;"><a href="https://www.digikey.com/en/products/detail/bourns-inc/PTV09A-4215F-B103/3820584">Link to product</a></td>
+<td style="text-align: center;"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Choice:</strong></p>
+<blockquote>
+<p><strong>PEC11-4215F-S24 Rotary Encoder:</strong> Its more user-friendly design and higher user quality are unmatched.</p>
+</blockquote>
 
 
 
 
 
 
+
+  
+  
 
 
 

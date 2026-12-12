@@ -841,68 +841,52 @@
 
 
 <h1 id="block-diagram">Block Diagram</h1>
-<p>I designed the master board, operator interface and local supply. The four ports along the lower edge connect to separate controllers. Lines show functional connections. Each ribbon has its own connector.</p>
+<p>I designed the master board, operator interface and local supply. The four ports along the lower edge connect to separate controllers. Lines show functional connections.</p>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../Draw_io.png" data-desc-position="bottom"><img alt="OpenField master board block diagram" src="../Draw_io.png"></a></p>
 <h2 id="how-each-part-helps">How each part helps</h2>
-<p>These are the <a href="https://ras4-f26-2028-team-1.github.io/RAS304-F26-team1.github.io/product-requirements/">team's design goals</a>.</p>
 <table>
 <thead>
 <tr>
 <th>Part</th>
 <th>Purpose</th>
-<th>Goal</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>Power supply</td>
 <td>Provides 5 V to the board. Its power use affects battery life.</td>
-<td>Four hours of use (PR-2)</td>
 </tr>
 <tr>
 <td>Controller</td>
 <td>Checks whether the other boards are ready.</td>
-<td>Safe startup (PR-13)</td>
 </tr>
 <tr>
 <td>Buttons</td>
 <td>Let the operator choose a pattern and request a start.</td>
-<td>Operator control (PR-13)</td>
 </tr>
 <tr>
 <td>LCD</td>
 <td>Shows the pattern and sensor warnings.</td>
-<td>Clear status and errors (PR-14, PR-15)</td>
 </tr>
 <tr>
 <td>LEDs</td>
 <td>Let me check the indicators during setup.</td>
-<td>Visible status (PR-15)</td>
 </tr>
 <tr>
 <td>Motor board</td>
 <td>Moves the robot along the pattern.</td>
-<td>Marks within 3 cm of the plan (PR-1)</td>
 </tr>
 <tr>
 <td>LiDAR</td>
 <td>Reports obstacles ahead.</td>
-<td>Stop at least 30 cm away (PR-9)</td>
 </tr>
 <tr>
 <td>Cliff sensor</td>
 <td>Detects an edge in the floor.</td>
-<td>Stop before a drop over 5 cm (PR-10)</td>
 </tr>
 <tr>
 <td>Spray board</td>
 <td>Starts and stops marking the floor.</td>
-<td>Stop spraying within 0.5 seconds (PR-12)</td>
-</tr>
-<tr>
-<td>Ribbon cables</td>
-<td>Let us replace one board at a time.</td>
-<td>Easy repairs (PR-17)</td>
 </tr>
 </tbody>
 </table>
