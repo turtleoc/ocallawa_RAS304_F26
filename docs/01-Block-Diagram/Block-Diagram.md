@@ -2,19 +2,7 @@
 
 I designed the master board, operator interface and local supply. The four ports along the lower edge connect to separate controllers. Lines show functional connections. Each ribbon has its own connector.
 
-~~~mermaid
-flowchart TB
-    P["DC input / F1 / LM7805"] --> M["Owen Callaway - PIC18F57Q43"]
-    B["Up / Down / Select / Back"] --> M
-    M --> L["20 x 4 LCD"]
-    M --> D["4 status LEDs"]
-    M --> A["Motor - Mimi Nadutey"]
-    M <--> R["LiDAR - Landon Kuhman"]
-    C["Cliff - Jaedyn Harris"] --> M
-    M --> S["Spray - Tan Thanh Huynh"]
-~~~
-
-[Editable diagram in this page's Markdown](https://github.com/turtleoc/ocallawa_RAS304_F26/blob/main/docs/01-Block-Diagram/Block-Diagram.md)
+![OpenField master board block diagram](Draw_io.png)
 
 ## How each part helps
 
