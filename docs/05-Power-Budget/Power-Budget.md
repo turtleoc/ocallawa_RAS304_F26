@@ -1,7 +1,5 @@
 # Power Budget
 
-[Original budget and BOM](RAS304.xlsx) - [Course template](PowerBudgetExample.xlsx){ .md-button }
-
 The original worksheet reflects the earlier encoder design. The revised estimate below uses the template margin.
 
 ## Estimated power use
