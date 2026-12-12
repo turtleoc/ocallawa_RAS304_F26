@@ -842,16 +842,7 @@
 
 <h1 id="block-diagram">Block Diagram</h1>
 <p>I designed the master board, operator interface and local supply. The four ports along the lower edge connect to separate controllers. Lines show functional connections. Each ribbon has its own connector.</p>
-<pre class="mermaid"><code>flowchart TB
-    P["DC input / F1 / LM7805"] --&gt; M["Owen Callaway - PIC18F57Q43"]
-    B["Up / Down / Select / Back"] --&gt; M
-    M --&gt; L["20 x 4 LCD"]
-    M --&gt; D["4 status LEDs"]
-    M --&gt; A["Motor - Mimi Nadutey"]
-    M &lt;--&gt; R["LiDAR - Landon Kuhman"]
-    C["Cliff - Jaedyn Harris"] --&gt; M
-    M --&gt; S["Spray - Tan Thanh Huynh"]</code></pre>
-<p><a href="https://github.com/turtleoc/ocallawa_RAS304_F26/blob/main/docs/01-Block-Diagram/Block-Diagram.md">Editable diagram in this page's Markdown</a></p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../Draw_io.png" data-desc-position="bottom"><img alt="OpenField master board block diagram" src="../Draw_io.png"></a></p>
 <h2 id="how-each-part-helps">How each part helps</h2>
 <p>These are the <a href="https://ras4-f26-2028-team-1.github.io/RAS304-F26-team1.github.io/product-requirements/">team's design goals</a>.</p>
 <table>
