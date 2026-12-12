@@ -1,7 +1,5 @@
 # Bill of Materials
 
-[Original purchasing worksheet](../05-Power-Budget/RAS304.xlsx)
-
 ## Master board parts
 
 The worksheet records early purchases. This table accounts for the controller, four subsystem connectors and four menu functions. The encoder footprint remains on the drawing. The menu uses buttons instead.

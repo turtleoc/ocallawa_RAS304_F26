@@ -1,59 +1,97 @@
-# Component Selection
+---
+Section Two : Component Selection
+---
 
-## Major components
+>For my design, the selected components are the **DFR0154 LCD Display** and the **PEC11-4215F-S24 Rotary Encoder**.
 
-Part | Why I chose it
----|---
-PIC18F57Q43 Curiosity Nano | It has enough pins for the controls and matches the other team boards.
-DFRobot DFR0154 LCD | Four rows give me room to show the pattern and robot status together.
-LM7805 regulator | It supplies 5 V and came with our kit.
+>The DFR0154 LCD display was selected because of its simple pinout and ease of use. Its serial communication interface reduces the number of connections required between the display and the PIC18F57Q43 microcontroller.
 
-## PIC pin assignments
+>The PEC11-4215F-S24 rotary encoder was selected because of its unlimited rotation and larger physical size compared to the other rotary encoder options. Its continuous rotation makes it well suited for navigating menus and adjusting settings through the human-machine interface.
 
-Connection | PIC pin
----|---
-Up | RA0
-Down | RA1
-Select | RB2
-Back | RF6
-LED 1 | RA4
-LED 2 | RD0
-LED 3 | RC7
-LED 4 | RE2
-LCD clock (SCL) | RC2
-LCD data (SDA) | RC3
-Pull-up power | RF5
-LiDAR | RD1 and RD2
-Motor signal | RD3
+>Additionally, our design will incorporate two pushbuttons for operating the human-machine interface.
 
-**LCD address** is `0x20`. The LiDAR and motor pins follow the [team code](https://ras4-f26-2028-team-1.github.io/RAS304-F26-team1.github.io/appendix/). The [schematic](../04-Schematic/schematic.md) shows an earlier layout.
 
-## MCC and project settings
+## Display Module
 
-Setting | Value
----|---
-Clock | 64 MHz
-Buttons | Inputs with pull-ups
-LEDs | Outputs
-LCD | Software I2C
-LiDAR | UART2, 9600 baud, 8N1
-Timer0 | 1 ms
-Interrupts | Timer0 and UART2 receive
-PWM1 | 16-bit
+The display module will provide a visual interface for the user, allowing information and settings to be displayed.
 
-## Display options
 
-I chose the $14 DFR0154 because it was easy to connect. The cheaper display was harder to mount, and the OLED offered more detail than the menu needed.
 
-![DFR0154 display](LCD_1.webp){ width="310" }
+## Display Module
 
-![ERM2004DNS-1 alternative](LCD_2.webp){ width="220" }
-![Hosyond OLED alternative](Hoysond.jpg){ width="220" }
+1. **DFR0154 Display**
 
-## From dial to buttons
+   ![DFR0154_Display](LCD_1.webp){style="width:350px; height:300px;"}
+   
 
-I considered two dials and a rotary encoder. With only a few menu options, four buttons made it easy to scroll, select a pattern and go back.
+   | Pros | Cons |
+   | :--: | :--: |
+   | Low cost US$14.00 | Bulky |
+   | Simple pinout | Low backlight contrast |
+   | [Link to product](https://www.digikey.com/en/products/detail/dfrobot/DFR0154/7597130) | |
 
-![WH148 potentiometer](Pot_1.jpg){ width="155" }
-![PEC11 encoder](Rotary%201.jpg){ width="155" }
-![PTV09A potentiometer](Pot_Small.jpg){ width="155" }
+2. **ERM2004DNS-1 Display**
+
+   ![ERM2004DNS-1 Display](./LCD_2.webp){style="width:350px; height:300px;"}
+
+   | Pros | Cons |
+   | :--: | :--: |
+   | Low cost US$7.79 | Complex pinout without additional module |
+   | High contrast | Difficult mounting |
+   | [Link to product](https://www.buydisplay.com/arduino-black-lcd-20x4-i2c-code-character-module-display-high-contrast) | |
+
+3. **Hosyond 2.42 SSD1309 Display**
+
+   ![Hosyond 2.42 SSD1309 Display](./Hoysond.jpg){style="width:350px; height:300px;"}
+
+   | Pros | Cons |
+   | :--: | :--: |
+   | Low cost US$15.99 | Complex setup |
+   | High pixel count | Fragile |
+   | Simple pinout | |
+   | [Link to product](https://www.amazon.com/Hosyond-inches-Display-SSD1309-Arduino/dp/B0G2RFLG1L/ref=sr_1_6?crid=2HMQACBZAN3Q7&dib=eyJ2IjoiMSJ9.Ow-e3_XoNgJW80RouUdQqt4rlTLRowULCs2eUHuLKh96rkOY7GfjGB9KO0b7LyYqkyDlR1Ymn0NjqUqPQ70i80z5Sw-e0HjGJRmJqaxuNWIXu2UgdwsEo4fIA0577m17iI01nDo7AWc9VjutFklhJ8ao0h4QHvXN__vHZTHHWMenyxvrRRYt3nBW_Jx11xhLwyEYtGaQqTf0qUNSZ8qS3zPj4jELu1l4KGe8Vm8Ufag.oeDuK4QLR1GEmp0xCKYhCaBLAN5Yi-H5MR_y_ucGP58&dib_tag=se&keywords=hoysond+2.4+oled&qid=1792512474&sprefix=hoysond+2.4+ole%2Caps%2C177&sr=8-6) | |
+
+**Choice:**
+
+> **DFR0154 LCD Display:** Its simplistic pinout allows the design to become significantly less complex.
+
+## Dial Interface
+
+This will allow the user to interact with the LCD display.
+
+1. **WH148 B10K Potentiometer**
+
+   ![WH148 B10K Potentiometer](./Pot_1.jpg){style="width:350px; height:300px;"}
+
+   | Pros | Cons |
+   | :--: | :--: |
+   | Low cost US$6.99 | Impact sensitive |
+   | Simple pinout | Limited rotation |
+   | Easy to setup | |
+   | [Link to product](https://www.amazon.com/dp/B07WWLC33K?lv=shuf&channelId=500&plpRedirect=mhFallback) | |
+
+2. **PEC11-4215F-S24 Rotary Encoder**
+
+   ![PEC11-4215F-S24 Rotary Encoder](./Rotary%201.jpg){style="width:350px; height:300px;"}
+
+   | Pros | Cons |
+   | :--: | :--: |
+   | Low cost US$4.50 | Impact sensitive |
+   | Unlimited rotation | Complex pinout |
+   | Larger physical size | Complex setup |
+   | [Link to product](https://www.adafruit.com/product/377) | |
+
+3. **PTV09A-4215F-B103 Potentiometer**
+
+   ![PTV09A-4215F-B103 Potentiometer](./Pot_Small.jpg){style="width:350px; height:300px;"}
+
+   | Pros | Cons |
+   | :--: | :--: |
+   | Very low cost US$0.89 | Impact sensitive |
+   | Simple analog interface | Limited rotation |
+   | Easy to connect | Small size (9mm) |
+   | [Link to product](https://www.digikey.com/en/products/detail/bourns-inc/PTV09A-4215F-B103/3820584) | |
+
+**Choice:**
+
+> **PEC11-4215F-S24 Rotary Encoder:** Its more user-friendly design and higher user quality are unmatched.
