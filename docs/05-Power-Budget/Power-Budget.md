@@ -1,6 +1,6 @@
 # Power Budget
 
-The original worksheet reflects the earlier encoder design. The revised estimate below uses the template margin.
+The original worksheet reflects the earlier encoder design.
 
 ## Estimated power use
 
@@ -17,6 +17,6 @@ R0, if installed | 1 | 5 mA | 5 mA
 
 ## What I learned
 
-The board needs about **127 mA at 5 V** under these assumptions. Adding the template's 25% margin gives a target of **159 mA**, or about **0.8 W**.
+The board needs about **127 mA at 5 V** under these assumptions. Adding a 25% margin gives a target of **159 mA**, or about **0.8 W**.
 
 The display and LEDs account for 70 mA, more than half the estimate. Dimming them when the robot is idle could save power. 
