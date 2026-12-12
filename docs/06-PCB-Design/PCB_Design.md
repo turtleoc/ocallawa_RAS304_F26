@@ -1,10 +1,14 @@
 # PCB Design
 
-## Assembled board
+## Assembled front
 
 ![Populated front with barrel jack, fuse, Nano, LEDs and four ribbon ports](../07-MicroController-Code/PCB_IRL.png)
 
-The power input is at the upper left. The red Nano sits beside the display and input headers. Four indicators occupy the lower left above the subsystem connectors. Only the populated front is documented by a photograph. Bare-board views and a populated rear photograph are unavailable.
+The power input is at the upper left. The red Nano sits beside the display and input headers. Four indicators occupy the lower left above the subsystem connectors.
+
+## Assembled back
+
+![Back of the master board after soldering](PCB_Back.png)
 
 ## ECAD front
 
