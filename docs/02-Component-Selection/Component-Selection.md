@@ -4,12 +4,6 @@
 
 I kept the DFR0154 display and switched from a dial to four buttons. Up, Down, Select and Back cover everything I need for the menu.
 
-Part | Quantity
----|---:
-PIC18F57Q43 Curiosity Nano | 1
-DFR0154 LCD | 1
-LM7805 | 1
-
 ## MCC configuration
 
 Connection | PIC pins
