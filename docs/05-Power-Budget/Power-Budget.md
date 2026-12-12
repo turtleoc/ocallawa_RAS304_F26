@@ -1,7 +1,5 @@
 # Power Budget
 
-The original worksheet reflects the earlier encoder design.
-
 ## Estimated power use
 
 I added up the current each part uses with the screen on and all four LEDs lit. The controller current is an estimate.
